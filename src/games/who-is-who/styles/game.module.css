@@ -1,0 +1,1142 @@
+/* ---------- Page scaffolding ---------- */
+
+.page {
+  width: min(560px, 100%);
+  margin: 0 auto;
+  padding: 8px 16px 44px;
+  display: grid;
+  gap: 20px;
+}
+
+.pageWide {
+  width: min(1180px, 100%);
+}
+
+.stack {
+  display: grid;
+  gap: 14px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.row > * {
+  flex: 1 1 140px;
+}
+
+.center {
+  text-align: center;
+  justify-items: center;
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.screenTitle {
+  font-size: clamp(1.7rem, 4.6vw, 2.3rem);
+  font-weight: 700;
+}
+
+/* Translucent panel that sits on the dark table. */
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-line);
+  border-radius: var(--radius);
+  padding: 18px;
+  backdrop-filter: blur(6px);
+}
+
+.panel h2 {
+  font-size: 1.15rem;
+}
+
+/* ---------- Home ---------- */
+
+.hero {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 18px 0 6px;
+  text-align: center;
+}
+
+.fan {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: clamp(132px, 34vw, 186px);
+  margin-bottom: 6px;
+}
+
+.fanCard {
+  width: clamp(78px, 20vw, 118px);
+  aspect-ratio: 1;
+  margin: 0 clamp(-22px, -4vw, -14px);
+  border: 5px solid #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25), 0 16px 28px rgba(0, 0, 0, 0.35);
+  transform-origin: 50% 120%;
+  animation: deal 520ms cubic-bezier(0.2, 1.2, 0.3, 1) both;
+}
+
+.fanCard img,
+.fanCard svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fanCard:nth-child(1) {
+  --tilt: -18deg;
+  animation-delay: 60ms;
+}
+
+.fanCard:nth-child(2) {
+  --tilt: -9deg;
+  animation-delay: 120ms;
+}
+
+.fanCard:nth-child(3) {
+  --tilt: 0deg;
+  z-index: 2;
+  animation-delay: 180ms;
+}
+
+.fanCard:nth-child(4) {
+  --tilt: 9deg;
+  animation-delay: 240ms;
+}
+
+.fanCard:nth-child(5) {
+  --tilt: 18deg;
+  animation-delay: 300ms;
+}
+
+.fanCard {
+  transform: rotate(var(--tilt, 0deg));
+}
+
+/* The mystery card in the middle of the fan. */
+.mystery {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(160deg, var(--violet), #3b23b0);
+  color: var(--sun);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3rem, 12vw, 4.6rem);
+  line-height: 1;
+}
+
+.fan .mystery {
+  width: clamp(92px, 24vw, 140px);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 13vw, 4.8rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #fff;
+  text-shadow:
+    0 5px 0 var(--violet),
+    0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.tagline {
+  color: var(--on-dark-muted);
+  font-size: 1.12rem;
+  max-width: 30ch;
+}
+
+.float {
+  position: absolute;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.13);
+  pointer-events: none;
+  animation: bob 5s ease-in-out infinite;
+}
+
+.float:nth-of-type(1) {
+  top: 4%;
+  left: 2%;
+  font-size: 3.4rem;
+  --spin: -14deg;
+}
+
+.float:nth-of-type(2) {
+  top: 38%;
+  right: 0;
+  font-size: 4.6rem;
+  --spin: 12deg;
+  animation-delay: -2s;
+}
+
+.float:nth-of-type(3) {
+  bottom: 6%;
+  left: 8%;
+  font-size: 2.4rem;
+  --spin: 18deg;
+  animation-delay: -3.4s;
+}
+
+/* ---------- Character set picker ---------- */
+
+.picker {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.picker legend {
+  padding: 0;
+  margin-bottom: 6px;
+}
+
+.pickerOption {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface-soft);
+  cursor: pointer;
+  transition:
+    border-color 120ms ease,
+    background 120ms ease,
+    transform 120ms ease;
+}
+
+.pickerOption:hover {
+  transform: translateY(-1px);
+  border-color: #b9aef5;
+}
+
+.pickerOption:has(input:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.pickerOn {
+  border-color: var(--violet);
+  background: #fff;
+  box-shadow: 0 4px 0 var(--violet);
+}
+
+.pickerFaces {
+  display: flex;
+  flex: none;
+  padding-left: 10px;
+}
+
+.pickerFaces > span {
+  width: 46px;
+  height: 46px;
+  margin-left: -10px;
+  border: 3px solid #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(30, 26, 63, 0.25);
+}
+
+.pickerFaces img,
+.pickerFaces svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pickerText {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+}
+
+.pickerText strong {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.12rem;
+}
+
+/* Selected is shown by the tick as well as the border colour. */
+.pickerCheck {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  color: transparent;
+  font-weight: 800;
+  flex: none;
+}
+
+.pickerOn .pickerCheck {
+  border-color: var(--violet);
+  background: var(--violet);
+  color: #fff;
+}
+
+/* ---------- Lobby ---------- */
+
+.lobbyGrid {
+  display: grid;
+  gap: 20px;
+}
+
+@media (min-width: 860px) {
+  .lobbyGrid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.qr {
+  width: min(250px, 66vw);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  padding: 8px;
+  border-radius: 20px;
+  background: #fff;
+  border: 3px dashed var(--line);
+}
+
+.qr svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.roomCode {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: clamp(1.7rem, 8vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-align: center;
+  user-select: all;
+}
+
+.playerList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.playerRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.12);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  animation: rise 260ms ease-out;
+}
+
+.playerRowEmpty {
+  background: transparent;
+  border: 2px dashed var(--panel-line);
+  color: var(--text-muted);
+  font-family: var(--font);
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.seat {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 700;
+  flex: none;
+}
+
+.seatTwo {
+  background: var(--teal);
+}
+
+.tag {
+  margin-left: auto;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  color: var(--on-dark);
+  font-family: var(--font);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex: none;
+  background: #3ddc97;
+  box-shadow: 0 0 0 3px rgba(61, 220, 151, 0.25);
+}
+
+/* Offline is a hollow ring, so the state is readable without colour. */
+.dotOff {
+  background: transparent;
+  border: 3px solid #ff8296;
+  box-shadow: none;
+}
+
+.request {
+  outline: 5px solid var(--sun);
+  animation: rise 240ms ease-out;
+}
+
+.request h2 {
+  font-size: 1.3rem;
+}
+
+.banner {
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 700;
+  text-align: center;
+  animation: rise 240ms ease-out;
+}
+
+.note {
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--panel-line);
+  text-align: center;
+  font-weight: 600;
+}
+
+.spinner {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 5px solid rgba(255, 255, 255, 0.18);
+  border-top-color: var(--sun);
+  animation: spin 900ms linear infinite;
+}
+
+/* ---------- Versus bar ---------- */
+
+.vs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+.vsPlayer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 8px 12px 8px 8px;
+  border-radius: 18px;
+  background: var(--panel);
+  border: 2px solid var(--panel-line);
+  transition:
+    border-color 200ms ease,
+    background 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.vsThem {
+  flex-direction: row-reverse;
+  padding: 8px 8px 8px 12px;
+  text-align: right;
+}
+
+/* Whose turn it is: a bright frame plus the "turn" label, not colour alone. */
+.vsActive {
+  border-color: var(--sun);
+  background: rgba(255, 197, 49, 0.16);
+  box-shadow: 0 0 0 4px rgba(255, 197, 49, 0.18);
+}
+
+.vsAvatar {
+  width: clamp(48px, 13vw, 64px);
+  aspect-ratio: 1;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid #fff;
+  background: #fff;
+  flex: none;
+}
+
+.vsAvatar img,
+.vsAvatar svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vsAvatar.mystery {
+  background: linear-gradient(160deg, var(--violet), #3b23b0);
+  font-size: clamp(1.6rem, 6vw, 2.2rem);
+}
+
+.vsText {
+  display: grid;
+  min-width: 0;
+}
+
+.vsName {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(0.98rem, 3.6vw, 1.2rem);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vsThem .vsName {
+  justify-content: flex-end;
+}
+
+.vsSub {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vsMid {
+  display: grid;
+  justify-items: center;
+  font-family: var(--font-display);
+  line-height: 1.05;
+}
+
+.vsMark {
+  font-weight: 700;
+  font-size: clamp(1.1rem, 4.4vw, 1.6rem);
+  color: var(--sun);
+}
+
+.vsRound {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+/* ---------- Character tiles ---------- */
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 8px;
+}
+
+.grid li {
+  /* Depth for the tip-back of eliminated tiles. */
+  perspective: 520px;
+}
+
+@media (min-width: 620px) {
+  .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px 12px;
+  }
+}
+
+/* Phones in landscape: more, smaller columns so the board fits the short screen. */
+@media (orientation: landscape) and (max-height: 520px) {
+  .grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 8px 6px;
+  }
+}
+
+.gridCompact {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (min-width: 520px) {
+  .gridCompact {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.card {
+  position: relative;
+  display: grid;
+  width: 100%;
+  padding: 4px 4px 0;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow:
+    0 4px 0 #c9c2ea,
+    0 10px 18px rgba(0, 0, 0, 0.28);
+  color: var(--ink);
+  text-align: center;
+  transform-origin: 50% 100%;
+  transition:
+    transform 340ms cubic-bezier(0.3, 1.5, 0.5, 1),
+    box-shadow 240ms ease,
+    filter 240ms ease;
+}
+
+button.card {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button.card:hover {
+  transform: translateY(-4px) rotate(-1deg);
+}
+
+button.card:active {
+  transform: translateY(2px);
+}
+
+.cardArt {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cardName {
+  padding: 3px 2px 5px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(0.76rem, 2.7vw, 1rem);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/*
+ * Eliminated: the tile tips back like a real game tile, loses its colour and gets a
+ * cross. Three cues, so the state never depends on colour alone.
+ */
+.cardDown,
+button.cardDown:hover {
+  transform: rotateX(46deg) scale(0.94);
+  background: #8f88b8;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+  color: #2a2550;
+}
+
+/* Only the picture is dimmed, so the cross on top of it stays bright. */
+.cardDown .portrait {
+  filter: saturate(0.1) brightness(0.62);
+}
+
+button.cardDown:hover .portrait {
+  filter: saturate(0.45) brightness(0.8);
+}
+
+.cardDown .cardName {
+  text-decoration: line-through;
+}
+
+.cross {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #ff5470;
+  stroke-width: 10;
+  stroke-linecap: round;
+  animation: stamp 220ms ease-out;
+}
+
+.cardSelected,
+button.cardSelected:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow:
+    0 0 0 4px var(--sun),
+    0 4px 0 4px var(--sun-deep),
+    0 16px 26px rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* ---------- Play ---------- */
+
+.playLayout {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 960px) {
+  .playLayout {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    align-items: start;
+  }
+}
+
+.side {
+  display: grid;
+  gap: 14px;
+}
+
+/* The tray the tiles stand on. */
+.board {
+  padding: 14px 12px 16px;
+  border-radius: 24px;
+  background: linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--panel-line);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.08);
+}
+
+.boardHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 4px 12px;
+}
+
+.boardHead h2 {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.count {
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+/* Turn card: a light piece on the table, so it reads as the thing to look at. */
+.turn {
+  --text: var(--ink);
+  --text-muted: var(--muted);
+  position: relative;
+  display: grid;
+  gap: 6px;
+  padding: 14px 18px 16px 22px;
+  border-radius: 20px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  animation: rise 260ms ease-out;
+}
+
+.turn::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 8px;
+  background: var(--violet);
+}
+
+.turnMine::before {
+  background: var(--sun);
+}
+
+.turnLabel {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.asked {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.turn .asked {
+  font-size: 1.08rem;
+}
+
+/* Phones: keep the turn card short so the board stays in view. */
+@media (max-width: 560px) {
+  .turn {
+    gap: 4px;
+    padding: 10px 14px 12px 20px;
+    font-size: 0.92rem;
+  }
+
+  .turnLabel {
+    font-size: 1.15rem;
+  }
+
+  .turn .asked {
+    font-size: 1rem;
+  }
+}
+
+/* YES / NO as a rubber stamp: icon + word + colour. */
+.answer {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 12px;
+  border: 2px solid currentColor;
+  border-radius: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  transform: rotate(-3deg);
+}
+
+.answerYes {
+  background: var(--yes-soft);
+  color: var(--yes);
+}
+
+.answerNo {
+  background: var(--no-soft);
+  color: var(--no);
+}
+
+.actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  gap: 12px;
+  margin: 0 -16px;
+  padding: 14px 16px max(14px, env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, rgba(21, 18, 47, 0.94) 34%);
+}
+
+.actions > * {
+  flex: 1;
+}
+
+@media (min-width: 960px) {
+  .actions {
+    position: static;
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--sun);
+  flex: none;
+}
+
+.history {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.historyItem {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.94rem;
+}
+
+/* The other player's entries sit on the opposite side, like a chat. */
+.historyTheirs {
+  background: rgba(106, 76, 245, 0.35);
+}
+
+.historyWho {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Question picker ---------- */
+
+.questionGroup {
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.questionGroup legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 50px;
+  padding: 8px 16px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 100ms ease,
+    border-color 100ms ease,
+    background 100ms ease;
+}
+
+.question:hover:not(:disabled) {
+  border-color: var(--violet);
+  background: var(--surface-soft);
+  transform: translateX(3px);
+}
+
+.question:disabled {
+  cursor: default;
+  color: var(--muted);
+  background: var(--surface-soft);
+  border-style: dashed;
+}
+
+/* ---------- Finished ---------- */
+
+.result {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding-top: 8px;
+  text-align: center;
+  animation: rise 320ms ease-out;
+}
+
+.resultEmoji {
+  font-size: 3.6rem;
+  line-height: 1;
+  animation: bounce 700ms ease-out;
+}
+
+.resultTitle {
+  font-size: clamp(2.4rem, 10vw, 3.6rem);
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 4px 0 var(--violet);
+}
+
+.resultWon {
+  color: var(--sun);
+  text-shadow: 0 4px 0 #a86a00;
+}
+
+.confetti {
+  position: absolute;
+  inset: -20px 0 auto;
+  height: 0;
+  pointer-events: none;
+}
+
+.confetti i {
+  position: absolute;
+  top: 0;
+  width: 10px;
+  height: 16px;
+  border-radius: 3px;
+  opacity: 0;
+  animation: fall 1900ms ease-in forwards;
+}
+
+.reveals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 180px));
+  justify-content: center;
+  gap: 18px;
+}
+
+.reveal {
+  display: grid;
+  gap: 8px;
+  text-align: center;
+  font-weight: 700;
+  animation: flipIn 520ms cubic-bezier(0.2, 1.2, 0.3, 1) both;
+}
+
+.reveal:nth-child(2) {
+  animation-delay: 160ms;
+}
+
+.fair {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--yes-soft);
+  color: var(--yes);
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.unfair {
+  background: var(--no-soft);
+  color: var(--no);
+  border-radius: var(--radius-sm);
+}
+
+.howTo {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  gap: 12px;
+}
+
+.howTo li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.howTo li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: var(--sun);
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+/* ---------- Motion ---------- */
+
+@keyframes rise {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+}
+
+@keyframes deal {
+  from {
+    transform: translateY(60px) rotate(0deg) scale(0.7);
+    opacity: 0;
+  }
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--spin, 0deg));
+  }
+  50% {
+    transform: translateY(-12px) rotate(var(--spin, 0deg));
+  }
+}
+
+@keyframes stamp {
+  from {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+@keyframes bounce {
+  0% {
+    transform: scale(0.3);
+  }
+  60% {
+    transform: scale(1.2);
+  }
+}
+
+@keyframes flipIn {
+  from {
+    transform: perspective(600px) rotateY(90deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-20px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(70vh) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

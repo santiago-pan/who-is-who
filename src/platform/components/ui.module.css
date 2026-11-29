@@ -1,0 +1,398 @@
+/* Shared platform UI: buttons, cards, fields, dialogs, header. */
+
+/* Chunky, pressable game buttons. */
+.button {
+  --btn-bg: var(--surface);
+  --btn-edge: #c9c2ea;
+  --btn-ink: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--btn-bg);
+  box-shadow:
+    0 5px 0 var(--btn-edge),
+    0 10px 18px rgba(0, 0, 0, 0.22);
+  color: var(--btn-ink);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.08rem;
+  letter-spacing: 0.01em;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 90ms ease,
+    box-shadow 90ms ease,
+    filter 120ms ease;
+}
+
+.button:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow:
+    0 1px 0 var(--btn-edge),
+    0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  filter: saturate(0.35);
+  opacity: 0.55;
+}
+
+.primary {
+  --btn-bg: var(--sun);
+  --btn-edge: var(--sun-deep);
+}
+
+/* Secondary action. (Class name kept from the first design.) */
+.sun {
+  --btn-bg: var(--violet);
+  --btn-edge: var(--violet-deep);
+  --btn-ink: #fff;
+}
+
+.danger {
+  --btn-bg: var(--no);
+  --btn-edge: #7f1a2d;
+  --btn-ink: #fff;
+}
+
+.ghost {
+  min-height: 42px;
+  padding: 6px 14px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+}
+
+.ghost:hover:not(:disabled) {
+  transform: none;
+  color: var(--text);
+  text-decoration-color: currentColor;
+}
+
+.ghost:active:not(:disabled) {
+  transform: none;
+  box-shadow: none;
+}
+
+.large {
+  min-height: 62px;
+  font-size: 1.25rem;
+  border-radius: 20px;
+}
+
+.block {
+  width: 100%;
+}
+
+/* Light surface: resets the scoped text colours for everything inside it. */
+.card {
+  --text: var(--ink);
+  --text-muted: var(--muted);
+  --text-danger: var(--no);
+  --focus: var(--violet);
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  padding: 22px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.input {
+  width: 100%;
+  min-height: 54px;
+  padding: 10px 14px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+
+.input:focus-visible {
+  outline-offset: 0;
+  border-color: var(--violet);
+  background: #fff;
+}
+
+.hint {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.errorText {
+  color: var(--text-danger);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.dialog {
+  --text: var(--ink);
+  --text-muted: var(--muted);
+  --text-danger: var(--no);
+  --focus: var(--violet);
+  width: min(560px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: pop 200ms cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.dialog::backdrop {
+  background: rgba(12, 9, 34, 0.72);
+  backdrop-filter: blur(3px);
+}
+
+.dialogWide {
+  width: min(760px, calc(100vw - 24px));
+}
+
+.dialogHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 16px 12px 22px;
+}
+
+.dialogHead h2 {
+  font-size: 1.45rem;
+}
+
+.dialogBody {
+  padding: 0 22px 22px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* On phones dialogs become bottom sheets, within thumb reach. */
+@media (max-width: 560px) {
+  .dialog,
+  .dialogWide {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 88dvh;
+    margin: auto 0 0;
+    border-radius: 26px 26px 0 0;
+  }
+
+  .dialog[open] {
+    animation: sheet 240ms cubic-bezier(0.2, 1, 0.3, 1);
+  }
+
+  .dialogBody {
+    padding-bottom: max(22px, env(safe-area-inset-bottom));
+  }
+}
+
+.iconButton {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-soft);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 1.1rem;
+  flex: none;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.98rem;
+  color: var(--on-dark-muted);
+}
+
+.brandMark {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--coral);
+  box-shadow: 0 3px 0 #c9432a;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.35rem;
+  transform: rotate(-6deg);
+}
+
+.headerTools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerTools .iconButton,
+.menuButton {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--on-dark);
+  border: 1px solid var(--panel-line);
+}
+
+.menu {
+  position: relative;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 120ms ease;
+}
+
+.menuButton:hover,
+.menuButton[aria-expanded='true'] {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.caret {
+  transition: transform 160ms ease;
+}
+
+.caretOpen {
+  transform: rotate(180deg);
+}
+
+.menuList {
+  --focus: var(--violet);
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 20;
+  min-width: 200px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+  transform-origin: top right;
+  animation: pop 160ms cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menuItem:hover,
+.menuItem:focus-visible {
+  background: var(--surface-soft);
+}
+
+.menuItem:focus-visible {
+  outline-offset: -3px;
+}
+
+/* The current language: a tick and heavier text, not colour alone. */
+.menuTick {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: transparent;
+  font-weight: 800;
+}
+
+.menuItem[aria-checked='true'] {
+  font-weight: 700;
+}
+
+.menuItem[aria-checked='true'] .menuTick {
+  background: var(--violet);
+  color: #fff;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+}
+
+@keyframes sheet {
+  from {
+    transform: translateY(40%);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .brandName {
+    display: none;
+  }
+}

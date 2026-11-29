@@ -1,0 +1,194 @@
+{
+  "app": {
+    "title": "Wie is het?",
+    "tagline": "Het raadspel voor het hele gezin. Twee spelers, twee schermen.",
+    "brand": "One Pan Family Games"
+  },
+  "common": {
+    "back": "Terug",
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "yes": "Ja",
+    "no": "Nee",
+    "you": "Jij",
+    "leave": "Spel verlaten",
+    "leaveConfirm": "Wil je dit spel verlaten? Het spel stopt dan voor beide spelers.",
+    "home": "Terug naar start",
+    "retry": "Probeer opnieuw"
+  },
+  "home": {
+    "create": "Spel maken",
+    "join": "Meedoen",
+    "howTo": "Zo speel je"
+  },
+  "settings": {
+    "language": "Taal",
+    "mute": "Geluid uitzetten",
+    "unmute": "Geluid aanzetten"
+  },
+  "create": {
+    "title": "Maak een spel",
+    "name": "Jouw naam",
+    "collection": "Personages",
+    "submit": "Kamer maken",
+    "creating": "Kamer wordt gemaakt…"
+  },
+  "collection": {
+    "classic": "Klassieke gezichten",
+    "count": "{{n}} personages"
+  },
+  "join": {
+    "title": "Doe mee met een spel",
+    "code": "Kamercode",
+    "codeHint": "De 8 letters en cijfers op het scherm van de spelleider.",
+    "codeInvalid": "Dat lijkt geen kamercode. Kijk het na en probeer het opnieuw.",
+    "nameRequired": "Vul je naam in.",
+    "submit": "Vraag om mee te doen",
+    "invited": "Je bent uitgenodigd voor kamer {{code}}."
+  },
+  "lobby": {
+    "title": "Wachtkamer",
+    "invite": "Nodig de tweede speler uit",
+    "scan": "Scan met de camera van een telefoon, of deel de link.",
+    "qrAlt": "QR-code met de uitnodigingslink",
+    "roomCode": "Kamercode",
+    "copyLink": "Link kopiëren",
+    "copied": "Gekopieerd!",
+    "share": "Delen",
+    "shareText": "Doe mee met mijn spel Wie is het?",
+    "players": "Spelers",
+    "host": "Spelleider",
+    "waitingPlayer": "Wachten tot een speler meedoet…",
+    "joinRequest": "{{name}} wil meedoen",
+    "approve": "Binnenlaten",
+    "decline": "Weigeren",
+    "start": "Spel starten",
+    "startHint": "Je kunt starten zodra er een tweede speler is.",
+    "waitingHost": "Je bent binnen! Wachten tot {{name}} het spel start…"
+  },
+  "status": {
+    "connecting": "Verbinden met je tegenstander…",
+    "awaitingApproval": "Wachten tot de spelleider je binnenlaat…",
+    "reconnecting": "Verbinding verbroken. Opnieuw verbinden…",
+    "signalingLost": "Opnieuw verbinden met de uitnodigingsdienst. Je huidige spel gaat gewoon door.",
+    "roomNotFound": "We kunnen die kamer niet vinden. Kijk de code na en check of de spelleider het spel nog open heeft.",
+    "rejectedFull": "In die kamer zitten al twee spelers.",
+    "rejectedDeclined": "De spelleider heeft je verzoek om mee te doen geweigerd.",
+    "sessionExpired": "Je plek in dat spel is er niet meer.",
+    "hostLeft": "De spelleider heeft het spel verlaten.",
+    "failed": "Er kan geen directe verbinding worden gemaakt. Sommige netwerken blokkeren verbindingen tussen apparaten. Probeer een ander netwerk, zoals mobiele data.",
+    "opponentDisconnected": "{{name}} heeft geen verbinding meer. Even wachten tot die terug is…",
+    "online": "Verbonden",
+    "offline": "Niet verbonden"
+  },
+  "select": {
+    "title": "Kies je geheime personage",
+    "hint": "{{name}} gaat raden wie jij hebt gekozen.",
+    "confirm": "Kies {{name}}",
+    "pickFirst": "Tik op een personage",
+    "chosen": "Jouw geheime personage",
+    "waiting": "Wachten tot {{name}} kiest…"
+  },
+  "play": {
+    "round": "Ronde {{n}}",
+    "yourTurn": "Jij bent aan de beurt",
+    "theirTurn": "{{name}} is aan de beurt",
+    "askPrompt": "Stel een vraag of doe een gok.",
+    "waitingAnswer": "Wachten op het antwoord…",
+    "eliminatePrompt": "Tik op de personages die niet kloppen. Beëindig daarna je beurt.",
+    "autoEliminated": "De personages die niet kloppen zijn omgeklapt. Bekijk het bord en beëindig daarna je beurt.",
+    "theyAreThinking": "{{name}} kiest een vraag…",
+    "theyAsked": "{{name}} vroeg:",
+    "youAsked": "Jij vroeg:",
+    "youAnswered": "Jij antwoordde:",
+    "theyGuessing": "{{name}} doet een gok…",
+    "ask": "Stel een vraag",
+    "guess": "Doe een gok",
+    "endTurn": "Beurt beëindigen",
+    "remaining_one": "Nog {{count}} personage over",
+    "remaining_other": "Nog {{count}} personages over",
+    "secret": "Jouw geheime personage",
+    "history": "Vragen tot nu toe",
+    "historyEmpty": "Nog geen vragen.",
+    "historyGuess": "Gok: {{character}}",
+    "autoEliminate": "Klap personages die niet kloppen voor mij om",
+    "eliminate": "Klap {{name}} om",
+    "restore": "Zet {{name}} weer rechtop"
+  },
+  "questions": {
+    "title": "Kies een vraag",
+    "asked": "Al gevraagd"
+  },
+  "attribute": {
+    "gender": "Geslacht",
+    "hairColor": "Haarkleur",
+    "hairStyle": "Kapsel",
+    "eyeColor": "Ogen",
+    "glasses": "Bril",
+    "hat": "Hoed",
+    "facialHair": "Snor of baard",
+    "freckles": "Sproeten",
+    "earrings": "Oorbellen",
+    "clothingColor": "Kleren"
+  },
+  "question": {
+    "gender_female": "Is jouw personage een vrouw?",
+    "gender_male": "Is jouw personage een man?",
+    "hairColor_black": "Heeft jouw personage zwart haar?",
+    "hairColor_brown": "Heeft jouw personage bruin haar?",
+    "hairColor_blonde": "Heeft jouw personage blond haar?",
+    "hairColor_red": "Heeft jouw personage rood haar?",
+    "hairColor_gray": "Heeft jouw personage grijs haar?",
+    "hairStyle_short": "Heeft jouw personage kort haar?",
+    "hairStyle_long": "Heeft jouw personage lang haar?",
+    "hairStyle_curly": "Heeft jouw personage krullen?",
+    "eyeColor_brown": "Heeft jouw personage bruine ogen?",
+    "eyeColor_blue": "Heeft jouw personage blauwe ogen?",
+    "eyeColor_green": "Heeft jouw personage groene ogen?",
+    "glasses_yes": "Draagt jouw personage een bril?",
+    "hat_yes": "Draagt jouw personage een hoed?",
+    "facialHair_mustache": "Heeft jouw personage een snor?",
+    "facialHair_beard": "Heeft jouw personage een baard?",
+    "freckles_yes": "Heeft jouw personage sproeten?",
+    "earrings_yes": "Draagt jouw personage oorbellen?",
+    "clothingColor_red": "Draagt jouw personage rood?",
+    "clothingColor_blue": "Draagt jouw personage blauw?",
+    "clothingColor_green": "Draagt jouw personage groen?",
+    "clothingColor_yellow": "Draagt jouw personage geel?",
+    "clothingColor_purple": "Draagt jouw personage paars?"
+  },
+  "guess": {
+    "title": "Wie is het?",
+    "hint": "Kies het personage dat {{name}} volgens jou heeft gekozen.",
+    "confirmTitle": "Gok je {{character}}?",
+    "warning": "Als je het fout hebt, verlies je de ronde.",
+    "confirm": "Ja, dat is mijn gok"
+  },
+  "finished": {
+    "youWin": "Jij wint!",
+    "youLose": "{{name}} wint!",
+    "correctGuessYou": "Je gokte {{character}}. Helemaal goed!",
+    "correctGuessThey": "{{name}} heeft jouw personage geraden.",
+    "wrongGuessYou": "Je gokte {{character}}, maar dat was het niet.",
+    "wrongGuessThey": "{{name}} gokte {{character}}, en dat was fout.",
+    "yourSecret": "Jouw personage",
+    "theirSecret": "Personage van {{name}}",
+    "verified": "Eerlijk gespeeld: gecontroleerd",
+    "notVerified": "Controle op eerlijk spel mislukt: de antwoorden van {{name}} kloppen niet met het getoonde personage.",
+    "rematch": "Nog een keer spelen",
+    "rematchWaiting": "Wachten op {{name}}…",
+    "rematchOffered": "{{name}} wil nog een keer spelen!"
+  },
+  "howTo": {
+    "title": "Zo speel je",
+    "step1": "Eén speler maakt een spel en nodigt de ander uit met de QR-code, de link of de kamercode.",
+    "step2": "Elke speler kiest in het geheim één personage.",
+    "step3": "Stel om de beurt een ja-neevraag over het personage van de ander.",
+    "step4": "Klap elk personage om dat niet bij het antwoord past.",
+    "step5": "Denk je dat je weet wie het is? Doe dan een gok. Goed geraden en je wint. Fout geraden en je verliest de ronde!"
+  },
+  "error": {
+    "createFailed": "We konden geen kamer maken. Check je internetverbinding en probeer het opnieuw.",
+    "insecureContext": "Deze pagina heeft een beveiligde verbinding (HTTPS) nodig om je personage geheim te houden."
+  }
+}

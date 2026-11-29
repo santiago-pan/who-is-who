@@ -1,0 +1,194 @@
+{
+  "app": {
+    "title": "Who Is Who?",
+    "tagline": "The family guessing game. Two players, two screens.",
+    "brand": "One Pan Family Games"
+  },
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "you": "You",
+    "leave": "Leave game",
+    "leaveConfirm": "Leave this game? The game will end for both players.",
+    "home": "Back to home",
+    "retry": "Try again"
+  },
+  "home": {
+    "create": "Create game",
+    "join": "Join game",
+    "howTo": "How to play"
+  },
+  "settings": {
+    "language": "Language",
+    "mute": "Turn sounds off",
+    "unmute": "Turn sounds on"
+  },
+  "create": {
+    "title": "Create a game",
+    "name": "Your name",
+    "collection": "Characters",
+    "submit": "Create room",
+    "creating": "Creating room…"
+  },
+  "collection": {
+    "classic": "Classic faces",
+    "count": "{{n}} characters"
+  },
+  "join": {
+    "title": "Join a game",
+    "code": "Room code",
+    "codeHint": "The 8 letters and numbers on the host's screen.",
+    "codeInvalid": "That doesn't look like a room code. Check it and try again.",
+    "nameRequired": "Please enter your name.",
+    "submit": "Ask to join",
+    "invited": "You've been invited to room {{code}}."
+  },
+  "lobby": {
+    "title": "Game lobby",
+    "invite": "Invite the second player",
+    "scan": "Scan with a phone camera, or share the link.",
+    "qrAlt": "QR code containing the invitation link",
+    "roomCode": "Room code",
+    "copyLink": "Copy link",
+    "copied": "Copied!",
+    "share": "Share",
+    "shareText": "Join my Who Is Who? game!",
+    "players": "Players",
+    "host": "Host",
+    "waitingPlayer": "Waiting for a player to join…",
+    "joinRequest": "{{name}} wants to join",
+    "approve": "Let them in",
+    "decline": "Decline",
+    "start": "Start game",
+    "startHint": "You can start once a second player has joined.",
+    "waitingHost": "You're in! Waiting for {{name}} to start the game…"
+  },
+  "status": {
+    "connecting": "Connecting to opponent…",
+    "awaitingApproval": "Waiting for the host to let you in…",
+    "reconnecting": "Connection lost. Reconnecting…",
+    "signalingLost": "Reconnecting to the invitation service. Your current game is not affected.",
+    "roomNotFound": "We couldn't find that room. Check the code, and make sure the host still has the game open.",
+    "rejectedFull": "That room already has two players.",
+    "rejectedDeclined": "The host declined your request to join.",
+    "sessionExpired": "Your place in that game is no longer available.",
+    "hostLeft": "The host has left the game.",
+    "failed": "Unable to establish a direct connection. Some networks block connections between devices. Try another network, such as mobile data.",
+    "opponentDisconnected": "{{name}} lost connection. Waiting for them to come back…",
+    "online": "Connected",
+    "offline": "Disconnected"
+  },
+  "select": {
+    "title": "Choose your secret character",
+    "hint": "{{name}} will try to guess who you picked.",
+    "confirm": "Choose {{name}}",
+    "pickFirst": "Tap a character",
+    "chosen": "Your secret character",
+    "waiting": "Waiting for {{name}} to choose…"
+  },
+  "play": {
+    "round": "Round {{n}}",
+    "yourTurn": "Your turn",
+    "theirTurn": "{{name}}'s turn",
+    "askPrompt": "Ask a question or make a guess.",
+    "waitingAnswer": "Waiting for the answer…",
+    "eliminatePrompt": "Tap the characters that don't match, then end your turn.",
+    "autoEliminated": "The characters that don't match are flipped down. Check the board, then end your turn.",
+    "theyAreThinking": "{{name}} is choosing a question…",
+    "theyAsked": "{{name}} asked:",
+    "youAsked": "You asked:",
+    "youAnswered": "You answered:",
+    "theyGuessing": "{{name}} is making a guess…",
+    "ask": "Ask a question",
+    "guess": "Make a guess",
+    "endTurn": "End turn",
+    "remaining_one": "{{count}} character left",
+    "remaining_other": "{{count}} characters left",
+    "secret": "Your secret character",
+    "history": "Questions so far",
+    "historyEmpty": "No questions yet.",
+    "historyGuess": "Guessed {{character}}",
+    "autoEliminate": "Flip down non-matching characters for me",
+    "eliminate": "Flip down {{name}}",
+    "restore": "Bring back {{name}}"
+  },
+  "questions": {
+    "title": "Pick a question",
+    "asked": "Already asked"
+  },
+  "attribute": {
+    "gender": "Gender",
+    "hairColor": "Hair color",
+    "hairStyle": "Hair style",
+    "eyeColor": "Eyes",
+    "glasses": "Glasses",
+    "hat": "Hat",
+    "facialHair": "Facial hair",
+    "freckles": "Freckles",
+    "earrings": "Earrings",
+    "clothingColor": "Clothes"
+  },
+  "question": {
+    "gender_female": "Is your character a woman?",
+    "gender_male": "Is your character a man?",
+    "hairColor_black": "Does your character have black hair?",
+    "hairColor_brown": "Does your character have brown hair?",
+    "hairColor_blonde": "Does your character have blonde hair?",
+    "hairColor_red": "Does your character have red hair?",
+    "hairColor_gray": "Does your character have gray hair?",
+    "hairStyle_short": "Does your character have short hair?",
+    "hairStyle_long": "Does your character have long hair?",
+    "hairStyle_curly": "Does your character have curly hair?",
+    "eyeColor_brown": "Does your character have brown eyes?",
+    "eyeColor_blue": "Does your character have blue eyes?",
+    "eyeColor_green": "Does your character have green eyes?",
+    "glasses_yes": "Does your character wear glasses?",
+    "hat_yes": "Is your character wearing a hat?",
+    "facialHair_mustache": "Does your character have a mustache?",
+    "facialHair_beard": "Does your character have a beard?",
+    "freckles_yes": "Does your character have freckles?",
+    "earrings_yes": "Is your character wearing earrings?",
+    "clothingColor_red": "Is your character wearing red?",
+    "clothingColor_blue": "Is your character wearing blue?",
+    "clothingColor_green": "Is your character wearing green?",
+    "clothingColor_yellow": "Is your character wearing yellow?",
+    "clothingColor_purple": "Is your character wearing purple?"
+  },
+  "guess": {
+    "title": "Who is it?",
+    "hint": "Pick the character you think {{name}} chose.",
+    "confirmTitle": "Guess {{character}}?",
+    "warning": "If you're wrong, you lose the round.",
+    "confirm": "Yes, that's my guess"
+  },
+  "finished": {
+    "youWin": "You win!",
+    "youLose": "{{name}} wins!",
+    "correctGuessYou": "You guessed {{character}}. Spot on!",
+    "correctGuessThey": "{{name}} guessed your character.",
+    "wrongGuessYou": "You guessed {{character}}, but that wasn't it.",
+    "wrongGuessThey": "{{name}} guessed {{character}}, and that was wrong.",
+    "yourSecret": "Your character",
+    "theirSecret": "{{name}}'s character",
+    "verified": "Fair play check passed",
+    "notVerified": "Fair play check failed: {{name}}'s answers don't match the character they revealed.",
+    "rematch": "Play again",
+    "rematchWaiting": "Waiting for {{name}}…",
+    "rematchOffered": "{{name}} wants to play again!"
+  },
+  "howTo": {
+    "title": "How to play",
+    "step1": "One player creates a game and invites the other with the QR code, link or room code.",
+    "step2": "Each player secretly picks one character.",
+    "step3": "Take turns asking a yes-or-no question about the other player's character.",
+    "step4": "Flip down every character that doesn't match the answer.",
+    "step5": "When you think you know who it is, make a guess. Guess right and you win. Guess wrong and you lose the round!"
+  },
+  "error": {
+    "createFailed": "We couldn't create a room. Check your internet connection and try again.",
+    "insecureContext": "This page needs a secure (HTTPS) connection to keep your character secret."
+  }
+}

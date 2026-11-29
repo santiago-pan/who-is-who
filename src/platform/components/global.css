@@ -1,0 +1,128 @@
+/*
+ * "Game night" theme: a deep indigo table that makes the pastel portraits pop, white
+ * game pieces on top of it, and one sunny accent for the thing to do next.
+ *
+ * Text colours are scoped: the page is dark, cards and dialogs are light. Components
+ * use the --text-* variables and the nearest surface decides what they resolve to.
+ */
+:root {
+  /* Table */
+  --bg: #15122f;
+  --bg-glow-1: #4a2fb8;
+  --bg-glow-2: #a12a6b;
+  --panel: rgba(255, 255, 255, 0.07);
+  --panel-line: rgba(255, 255, 255, 0.14);
+  --on-dark: #f6f3ff;
+  --on-dark-muted: #bdb6ea;
+
+  /* Pieces */
+  --surface: #ffffff;
+  --surface-soft: #f3f0ff;
+  --ink: #1e1a3f;
+  --muted: #5f5986;
+  --line: #e3dff5;
+
+  /* Accents */
+  --sun: #ffc531;
+  --sun-deep: #d99400;
+  --violet: #6a4cf5;
+  --violet-deep: #452bc4;
+  --coral: #ff6b4a;
+  --teal: #19c2a8;
+  --yes: #0f7a52;
+  --yes-soft: #d6f7e8;
+  --no: #c22a45;
+  --no-soft: #ffe1e6;
+
+  /* Scoped text colours: dark-page defaults, overridden on light surfaces. */
+  --text: var(--on-dark);
+  --text-muted: var(--on-dark-muted);
+  --text-danger: #ff9aa9;
+  --focus: var(--sun);
+
+  --radius: 22px;
+  --radius-sm: 14px;
+  --shadow: 0 4px 0 rgba(0, 0, 0, 0.22), 0 14px 30px rgba(0, 0, 0, 0.3);
+  --font: ui-rounded, 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Segoe UI', system-ui,
+    -apple-system, 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --font-display: 'Fredoka Variable', var(--font);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background:
+    radial-gradient(900px 520px at 8% -8%, var(--bg-glow-1) 0, transparent 62%),
+    radial-gradient(760px 460px at 104% 4%, var(--bg-glow-2) 0, transparent 58%),
+    radial-gradient(rgba(255, 255, 255, 0.07) 1.5px, transparent 1.6px) 0 0 / 26px 26px,
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

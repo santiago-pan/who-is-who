@@ -1,0 +1,413 @@
+{
+  "id": "classic",
+  "characters": [
+    {
+      "id": "ada",
+      "name": "Ada",
+      "skinTone": 2,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "black",
+        "hairStyle": "curly",
+        "eyeColor": "brown",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": true,
+        "clothingColor": "yellow"
+      }
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "skinTone": 3,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "brown",
+        "hairStyle": "short",
+        "eyeColor": "brown",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "beard",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "green"
+      }
+    },
+    {
+      "id": "chen",
+      "name": "Chen",
+      "skinTone": 2,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "black",
+        "hairStyle": "short",
+        "eyeColor": "brown",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "blue"
+      }
+    },
+    {
+      "id": "dalia",
+      "name": "Dalia",
+      "skinTone": 3,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "black",
+        "hairStyle": "long",
+        "eyeColor": "green",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": true,
+        "clothingColor": "purple"
+      }
+    },
+    {
+      "id": "emeka",
+      "name": "Emeka",
+      "skinTone": 4,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "black",
+        "hairStyle": "short",
+        "eyeColor": "brown",
+        "glasses": false,
+        "hat": true,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "red"
+      }
+    },
+    {
+      "id": "freya",
+      "name": "Freya",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "blonde",
+        "hairStyle": "long",
+        "eyeColor": "blue",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": true,
+        "earrings": false,
+        "clothingColor": "green"
+      }
+    },
+    {
+      "id": "gus",
+      "name": "Gus",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "gray",
+        "hairStyle": "short",
+        "eyeColor": "blue",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "mustache",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "red"
+      }
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "skinTone": 2,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "brown",
+        "hairStyle": "long",
+        "eyeColor": "brown",
+        "glasses": false,
+        "hat": true,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": true,
+        "clothingColor": "yellow"
+      }
+    },
+    {
+      "id": "ivo",
+      "name": "Ivo",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "red",
+        "hairStyle": "curly",
+        "eyeColor": "green",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "beard",
+        "freckles": true,
+        "earrings": false,
+        "clothingColor": "blue"
+      }
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "skinTone": 4,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "black",
+        "hairStyle": "curly",
+        "eyeColor": "brown",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": true,
+        "clothingColor": "green"
+      }
+    },
+    {
+      "id": "kofi",
+      "name": "Kofi",
+      "skinTone": 4,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "black",
+        "hairStyle": "short",
+        "eyeColor": "brown",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "beard",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "yellow"
+      }
+    },
+    {
+      "id": "lena",
+      "name": "Lena",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "blonde",
+        "hairStyle": "short",
+        "eyeColor": "green",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": true,
+        "clothingColor": "purple"
+      }
+    },
+    {
+      "id": "mateo",
+      "name": "Mateo",
+      "skinTone": 3,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "brown",
+        "hairStyle": "curly",
+        "eyeColor": "brown",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "mustache",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "blue"
+      }
+    },
+    {
+      "id": "nora",
+      "name": "Nora",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "red",
+        "hairStyle": "long",
+        "eyeColor": "blue",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": true,
+        "earrings": true,
+        "clothingColor": "yellow"
+      }
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "skinTone": 3,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "brown",
+        "hairStyle": "short",
+        "eyeColor": "green",
+        "glasses": false,
+        "hat": true,
+        "facialHair": "beard",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "purple"
+      }
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "skinTone": 3,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "brown",
+        "hairStyle": "long",
+        "eyeColor": "brown",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": true,
+        "clothingColor": "red"
+      }
+    },
+    {
+      "id": "quinn",
+      "name": "Quinn",
+      "skinTone": 2,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "blonde",
+        "hairStyle": "curly",
+        "eyeColor": "blue",
+        "glasses": false,
+        "hat": true,
+        "facialHair": "none",
+        "freckles": true,
+        "earrings": false,
+        "clothingColor": "red"
+      }
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "skinTone": 2,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "gray",
+        "hairStyle": "long",
+        "eyeColor": "brown",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": true,
+        "clothingColor": "green"
+      }
+    },
+    {
+      "id": "sven",
+      "name": "Sven",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "blonde",
+        "hairStyle": "short",
+        "eyeColor": "blue",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "mustache",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "yellow"
+      }
+    },
+    {
+      "id": "tara",
+      "name": "Tara",
+      "skinTone": 4,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "brown",
+        "hairStyle": "long",
+        "eyeColor": "green",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": true,
+        "earrings": false,
+        "clothingColor": "blue"
+      }
+    },
+    {
+      "id": "ugo",
+      "name": "Ugo",
+      "skinTone": 4,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "gray",
+        "hairStyle": "short",
+        "eyeColor": "brown",
+        "glasses": false,
+        "hat": true,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "blue"
+      }
+    },
+    {
+      "id": "vera",
+      "name": "Vera",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "red",
+        "hairStyle": "short",
+        "eyeColor": "green",
+        "glasses": false,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": true,
+        "earrings": false,
+        "clothingColor": "purple"
+      }
+    },
+    {
+      "id": "wim",
+      "name": "Wim",
+      "skinTone": 1,
+      "attributes": {
+        "gender": "male",
+        "hairColor": "blonde",
+        "hairStyle": "long",
+        "eyeColor": "blue",
+        "glasses": false,
+        "hat": true,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "green"
+      }
+    },
+    {
+      "id": "yuki",
+      "name": "Yuki",
+      "skinTone": 2,
+      "attributes": {
+        "gender": "female",
+        "hairColor": "red",
+        "hairStyle": "long",
+        "eyeColor": "blue",
+        "glasses": true,
+        "hat": false,
+        "facialHair": "none",
+        "freckles": false,
+        "earrings": false,
+        "clothingColor": "red"
+      }
+    }
+  ]
+}

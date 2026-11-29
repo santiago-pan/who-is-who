@@ -1,0 +1,42 @@
+{
+  "CallerReference": "__CALLER_REF__",
+  "Comment": "One Pan Family Games (static)",
+  "Enabled": true,
+  "Aliases": { "Quantity": 1, "Items": ["__DOMAIN__"] },
+  "DefaultRootObject": "",
+  "HttpVersion": "http2and3",
+  "IsIPV6Enabled": true,
+  "PriceClass": "PriceClass_100",
+  "Origins": {
+    "Quantity": 1,
+    "Items": [
+      {
+        "Id": "games-s3",
+        "DomainName": "__BUCKET__.s3.__BUCKET_REGION__.amazonaws.com",
+        "OriginAccessControlId": "__OAC_ID__",
+        "S3OriginConfig": { "OriginAccessIdentity": "" }
+      }
+    ]
+  },
+  "DefaultCacheBehavior": {
+    "TargetOriginId": "games-s3",
+    "ViewerProtocolPolicy": "redirect-to-https",
+    "AllowedMethods": {
+      "Quantity": 2,
+      "Items": ["GET", "HEAD"],
+      "CachedMethods": { "Quantity": 2, "Items": ["GET", "HEAD"] }
+    },
+    "Compress": true,
+    "CachePolicyId": "658327ea-f89d-4fab-a63d-7e88639e58f6",
+    "ResponseHeadersPolicyId": "__HEADERS_POLICY_ID__",
+    "FunctionAssociations": {
+      "Quantity": 1,
+      "Items": [{ "EventType": "viewer-request", "FunctionARN": "__FUNCTION_ARN__" }]
+    }
+  },
+  "ViewerCertificate": {
+    "ACMCertificateArn": "__CERT_ARN__",
+    "SSLSupportMethod": "sni-only",
+    "MinimumProtocolVersion": "TLSv1.2_2021"
+  }
+}

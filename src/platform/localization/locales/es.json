@@ -1,0 +1,194 @@
+{
+  "app": {
+    "title": "¿Quién es quién?",
+    "tagline": "El juego de adivinar para toda la familia. Dos jugadores, dos pantallas.",
+    "brand": "One Pan Family Games"
+  },
+  "common": {
+    "back": "Atrás",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "yes": "Sí",
+    "no": "No",
+    "you": "Tú",
+    "leave": "Salir de la partida",
+    "leaveConfirm": "¿Quieres salir de esta partida? La partida terminará para los dos jugadores.",
+    "home": "Volver al inicio",
+    "retry": "Intentar de nuevo"
+  },
+  "home": {
+    "create": "Crear partida",
+    "join": "Unirse a una partida",
+    "howTo": "Cómo se juega"
+  },
+  "settings": {
+    "language": "Idioma",
+    "mute": "Apagar los sonidos",
+    "unmute": "Encender los sonidos"
+  },
+  "create": {
+    "title": "Crear una partida",
+    "name": "Tu nombre",
+    "collection": "Personajes",
+    "submit": "Crear sala",
+    "creating": "Creando la sala…"
+  },
+  "collection": {
+    "classic": "Caras clásicas",
+    "count": "{{n}} personajes"
+  },
+  "join": {
+    "title": "Unirse a una partida",
+    "code": "Código de la sala",
+    "codeHint": "Las 8 letras y números que aparecen en la pantalla del anfitrión.",
+    "codeInvalid": "Eso no parece un código de sala. Revísalo e inténtalo de nuevo.",
+    "nameRequired": "Escribe tu nombre.",
+    "submit": "Pedir unirse",
+    "invited": "Te han invitado a la sala {{code}}."
+  },
+  "lobby": {
+    "title": "Sala de espera",
+    "invite": "Invita al segundo jugador",
+    "scan": "Escanea con la cámara de un teléfono o comparte el enlace.",
+    "qrAlt": "Código QR con el enlace de invitación",
+    "roomCode": "Código de la sala",
+    "copyLink": "Copiar enlace",
+    "copied": "¡Copiado!",
+    "share": "Compartir",
+    "shareText": "¡Únete a mi partida de ¿Quién es quién?!",
+    "players": "Jugadores",
+    "host": "Anfitrión",
+    "waitingPlayer": "Esperando a que se una un jugador…",
+    "joinRequest": "{{name}} quiere unirse",
+    "approve": "Dejar entrar",
+    "decline": "Rechazar",
+    "start": "Empezar partida",
+    "startHint": "Puedes empezar cuando se una un segundo jugador.",
+    "waitingHost": "¡Ya estás dentro! Esperando a que {{name}} empiece la partida…"
+  },
+  "status": {
+    "connecting": "Conectando con tu rival…",
+    "awaitingApproval": "Esperando a que el anfitrión te deje entrar…",
+    "reconnecting": "Se perdió la conexión. Reconectando…",
+    "signalingLost": "Reconectando con el servicio de invitaciones. Tu partida actual no se ve afectada.",
+    "roomNotFound": "No encontramos esa sala. Revisa el código y comprueba que el anfitrión sigue con el juego abierto.",
+    "rejectedFull": "Esa sala ya tiene dos jugadores.",
+    "rejectedDeclined": "El anfitrión rechazó tu petición para unirte.",
+    "sessionExpired": "Tu lugar en esa partida ya no está disponible.",
+    "hostLeft": "El anfitrión ha salido de la partida.",
+    "failed": "No se pudo establecer una conexión directa. Algunas redes bloquean las conexiones entre dispositivos. Prueba con otra red, como los datos móviles.",
+    "opponentDisconnected": "{{name}} perdió la conexión. Esperando a que vuelva…",
+    "online": "Con conexión",
+    "offline": "Sin conexión"
+  },
+  "select": {
+    "title": "Elige tu personaje secreto",
+    "hint": "{{name}} intentará adivinar a quién elegiste.",
+    "confirm": "Elegir a {{name}}",
+    "pickFirst": "Toca un personaje",
+    "chosen": "Tu personaje secreto",
+    "waiting": "Esperando a que {{name}} elija…"
+  },
+  "play": {
+    "round": "Ronda {{n}}",
+    "yourTurn": "Tu turno",
+    "theirTurn": "Turno de {{name}}",
+    "askPrompt": "Haz una pregunta o intenta adivinar.",
+    "waitingAnswer": "Esperando la respuesta…",
+    "eliminatePrompt": "Toca los personajes que no coinciden y luego termina tu turno.",
+    "autoEliminated": "Los personajes que no coinciden ya están bajados. Revisa el tablero y luego termina tu turno.",
+    "theyAreThinking": "{{name}} está eligiendo una pregunta…",
+    "theyAsked": "{{name}} preguntó:",
+    "youAsked": "Preguntaste:",
+    "youAnswered": "Respondiste:",
+    "theyGuessing": "{{name}} está intentando adivinar…",
+    "ask": "Hacer una pregunta",
+    "guess": "Adivinar",
+    "endTurn": "Terminar turno",
+    "remaining_one": "Queda {{count}} personaje",
+    "remaining_other": "Quedan {{count}} personajes",
+    "secret": "Tu personaje secreto",
+    "history": "Preguntas hasta ahora",
+    "historyEmpty": "Todavía no hay preguntas.",
+    "historyGuess": "Intento: {{character}}",
+    "autoEliminate": "Bajar por mí los personajes que no coinciden",
+    "eliminate": "Bajar a {{name}}",
+    "restore": "Volver a subir a {{name}}"
+  },
+  "questions": {
+    "title": "Elige una pregunta",
+    "asked": "Ya preguntada"
+  },
+  "attribute": {
+    "gender": "Género",
+    "hairColor": "Color de pelo",
+    "hairStyle": "Peinado",
+    "eyeColor": "Ojos",
+    "glasses": "Gafas",
+    "hat": "Sombrero",
+    "facialHair": "Bigote o barba",
+    "freckles": "Pecas",
+    "earrings": "Aretes",
+    "clothingColor": "Ropa"
+  },
+  "question": {
+    "gender_female": "¿Tu personaje es una mujer?",
+    "gender_male": "¿Tu personaje es un hombre?",
+    "hairColor_black": "¿Tu personaje tiene el pelo negro?",
+    "hairColor_brown": "¿Tu personaje tiene el pelo castaño?",
+    "hairColor_blonde": "¿Tu personaje tiene el pelo rubio?",
+    "hairColor_red": "¿Tu personaje tiene el pelo rojo?",
+    "hairColor_gray": "¿Tu personaje tiene el pelo gris?",
+    "hairStyle_short": "¿Tu personaje tiene el pelo corto?",
+    "hairStyle_long": "¿Tu personaje tiene el pelo largo?",
+    "hairStyle_curly": "¿Tu personaje tiene el pelo rizado?",
+    "eyeColor_brown": "¿Tu personaje tiene los ojos marrones?",
+    "eyeColor_blue": "¿Tu personaje tiene los ojos azules?",
+    "eyeColor_green": "¿Tu personaje tiene los ojos verdes?",
+    "glasses_yes": "¿Tu personaje lleva gafas?",
+    "hat_yes": "¿Tu personaje lleva sombrero?",
+    "facialHair_mustache": "¿Tu personaje tiene bigote?",
+    "facialHair_beard": "¿Tu personaje tiene barba?",
+    "freckles_yes": "¿Tu personaje tiene pecas?",
+    "earrings_yes": "¿Tu personaje lleva aretes?",
+    "clothingColor_red": "¿Tu personaje va vestido de rojo?",
+    "clothingColor_blue": "¿Tu personaje va vestido de azul?",
+    "clothingColor_green": "¿Tu personaje va vestido de verde?",
+    "clothingColor_yellow": "¿Tu personaje va vestido de amarillo?",
+    "clothingColor_purple": "¿Tu personaje va vestido de morado?"
+  },
+  "guess": {
+    "title": "¿Quién es?",
+    "hint": "Elige el personaje que crees que eligió {{name}}.",
+    "confirmTitle": "¿Es {{character}}?",
+    "warning": "Si fallas, pierdes la ronda.",
+    "confirm": "Sí, es mi respuesta"
+  },
+  "finished": {
+    "youWin": "¡Ganaste!",
+    "youLose": "¡Gana {{name}}!",
+    "correctGuessYou": "Dijiste {{character}}. ¡Acertaste!",
+    "correctGuessThey": "{{name}} adivinó tu personaje.",
+    "wrongGuessYou": "Dijiste {{character}}, pero no era.",
+    "wrongGuessThey": "{{name}} dijo {{character}}, y no era.",
+    "yourSecret": "Tu personaje",
+    "theirSecret": "Personaje de {{name}}",
+    "verified": "Comprobación de juego limpio superada",
+    "notVerified": "La comprobación de juego limpio falló: las respuestas de {{name}} no coinciden con el personaje que mostró.",
+    "rematch": "Jugar otra vez",
+    "rematchWaiting": "Esperando a {{name}}…",
+    "rematchOffered": "¡{{name}} quiere jugar otra vez!"
+  },
+  "howTo": {
+    "title": "Cómo se juega",
+    "step1": "Un jugador crea una partida e invita al otro con el código QR, el enlace o el código de la sala.",
+    "step2": "Cada jugador elige un personaje en secreto.",
+    "step3": "Por turnos, cada uno hace una pregunta de sí o no sobre el personaje del otro jugador.",
+    "step4": "Baja todos los personajes que no coinciden con la respuesta.",
+    "step5": "Cuando creas que sabes quién es, intenta adivinar. Si aciertas, ganas. Si fallas, ¡pierdes la ronda!"
+  },
+  "error": {
+    "createFailed": "No pudimos crear la sala. Revisa tu conexión a internet e inténtalo de nuevo.",
+    "insecureContext": "Esta página necesita una conexión segura (HTTPS) para mantener tu personaje en secreto."
+  }
+}

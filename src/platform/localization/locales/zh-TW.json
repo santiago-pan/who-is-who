@@ -1,0 +1,194 @@
+{
+  "app": {
+    "title": "猜猜我是誰？",
+    "tagline": "全家一起玩的猜謎遊戲。兩位玩家，兩個螢幕。",
+    "brand": "One Pan Family Games"
+  },
+  "common": {
+    "back": "返回",
+    "cancel": "取消",
+    "close": "關閉",
+    "yes": "是",
+    "no": "不是",
+    "you": "你",
+    "leave": "離開遊戲",
+    "leaveConfirm": "要離開這場遊戲嗎？兩位玩家的遊戲都會結束。",
+    "home": "回到首頁",
+    "retry": "再試一次"
+  },
+  "home": {
+    "create": "建立遊戲",
+    "join": "加入遊戲",
+    "howTo": "怎麼玩"
+  },
+  "settings": {
+    "language": "語言",
+    "mute": "關閉音效",
+    "unmute": "開啟音效"
+  },
+  "create": {
+    "title": "建立遊戲",
+    "name": "你的名字",
+    "collection": "角色",
+    "submit": "建立房間",
+    "creating": "正在建立房間…"
+  },
+  "collection": {
+    "classic": "經典臉孔",
+    "count": "{{n}} 個角色"
+  },
+  "join": {
+    "title": "加入遊戲",
+    "code": "房間代碼",
+    "codeHint": "房主螢幕上的 8 個英文字母和數字。",
+    "codeInvalid": "這看起來不像房間代碼。請檢查後再試一次。",
+    "nameRequired": "請輸入你的名字。",
+    "submit": "請求加入",
+    "invited": "有人邀請你加入房間 {{code}}。"
+  },
+  "lobby": {
+    "title": "遊戲大廳",
+    "invite": "邀請第二位玩家",
+    "scan": "用手機相機掃描，或是分享連結。",
+    "qrAlt": "內含邀請連結的 QR Code",
+    "roomCode": "房間代碼",
+    "copyLink": "複製連結",
+    "copied": "已複製！",
+    "share": "分享",
+    "shareText": "來加入我的「猜猜我是誰？」遊戲吧！",
+    "players": "玩家",
+    "host": "房主",
+    "waitingPlayer": "正在等玩家加入…",
+    "joinRequest": "{{name}} 想要加入",
+    "approve": "讓他加入",
+    "decline": "拒絕",
+    "start": "開始遊戲",
+    "startHint": "第二位玩家加入後就可以開始。",
+    "waitingHost": "你進來了！正在等 {{name}} 開始遊戲…"
+  },
+  "status": {
+    "connecting": "正在連線到對手…",
+    "awaitingApproval": "正在等房主讓你加入…",
+    "reconnecting": "連線中斷了。正在重新連線…",
+    "signalingLost": "正在重新連線到邀請服務。目前的遊戲不受影響。",
+    "roomNotFound": "找不到這個房間。請檢查代碼，並確認房主還開著遊戲。",
+    "rejectedFull": "這個房間已經有兩位玩家了。",
+    "rejectedDeclined": "房主拒絕了你的加入請求。",
+    "sessionExpired": "你在那場遊戲的位置已經不在了。",
+    "hostLeft": "房主已經離開遊戲。",
+    "failed": "無法建立直接連線。有些網路會擋住裝置之間的連線。請換一個網路試試，例如行動網路。",
+    "opponentDisconnected": "{{name}} 斷線了。正在等他回來…",
+    "online": "已連線",
+    "offline": "已斷線"
+  },
+  "select": {
+    "title": "選擇你的祕密角色",
+    "hint": "{{name}} 會試著猜出你選了誰。",
+    "confirm": "選擇 {{name}}",
+    "pickFirst": "點一個角色",
+    "chosen": "你的祕密角色",
+    "waiting": "正在等 {{name}} 選擇…"
+  },
+  "play": {
+    "round": "第 {{n}} 局",
+    "yourTurn": "輪到你了",
+    "theirTurn": "輪到 {{name}}",
+    "askPrompt": "問一個問題，或是猜猜看。",
+    "waitingAnswer": "正在等對方回答…",
+    "eliminatePrompt": "點一下不符合的角色，然後結束你的回合。",
+    "autoEliminated": "不符合的角色已經蓋起來了。看看板子，然後結束你的回合。",
+    "theyAreThinking": "{{name}} 正在選問題…",
+    "theyAsked": "{{name}} 問：",
+    "youAsked": "你問：",
+    "youAnswered": "你回答：",
+    "theyGuessing": "{{name}} 正在猜…",
+    "ask": "問問題",
+    "guess": "猜猜看",
+    "endTurn": "結束回合",
+    "remaining_one": "還剩 {{count}} 個角色",
+    "remaining_other": "還剩 {{count}} 個角色",
+    "secret": "你的祕密角色",
+    "history": "問過的問題",
+    "historyEmpty": "還沒有問過問題。",
+    "historyGuess": "猜了 {{character}}",
+    "autoEliminate": "幫我把不符合的角色蓋起來",
+    "eliminate": "把 {{name}} 蓋起來",
+    "restore": "把 {{name}} 翻回來"
+  },
+  "questions": {
+    "title": "選一個問題",
+    "asked": "已經問過"
+  },
+  "attribute": {
+    "gender": "性別",
+    "hairColor": "頭髮顏色",
+    "hairStyle": "髮型",
+    "eyeColor": "眼睛",
+    "glasses": "眼鏡",
+    "hat": "帽子",
+    "facialHair": "鬍子",
+    "freckles": "雀斑",
+    "earrings": "耳環",
+    "clothingColor": "衣服"
+  },
+  "question": {
+    "gender_female": "你的角色是女生嗎？",
+    "gender_male": "你的角色是男生嗎？",
+    "hairColor_black": "你的角色是黑色頭髮嗎？",
+    "hairColor_brown": "你的角色是咖啡色頭髮嗎？",
+    "hairColor_blonde": "你的角色是金色頭髮嗎？",
+    "hairColor_red": "你的角色是紅色頭髮嗎？",
+    "hairColor_gray": "你的角色是灰色頭髮嗎？",
+    "hairStyle_short": "你的角色是短頭髮嗎？",
+    "hairStyle_long": "你的角色是長頭髮嗎？",
+    "hairStyle_curly": "你的角色是捲頭髮嗎？",
+    "eyeColor_brown": "你的角色是咖啡色眼睛嗎？",
+    "eyeColor_blue": "你的角色是藍色眼睛嗎？",
+    "eyeColor_green": "你的角色是綠色眼睛嗎？",
+    "glasses_yes": "你的角色有戴眼鏡嗎？",
+    "hat_yes": "你的角色有戴帽子嗎？",
+    "facialHair_mustache": "你的角色有八字鬍嗎？",
+    "facialHair_beard": "你的角色有落腮鬍嗎？",
+    "freckles_yes": "你的角色有雀斑嗎？",
+    "earrings_yes": "你的角色有戴耳環嗎？",
+    "clothingColor_red": "你的角色穿紅色的衣服嗎？",
+    "clothingColor_blue": "你的角色穿藍色的衣服嗎？",
+    "clothingColor_green": "你的角色穿綠色的衣服嗎？",
+    "clothingColor_yellow": "你的角色穿黃色的衣服嗎？",
+    "clothingColor_purple": "你的角色穿紫色的衣服嗎？"
+  },
+  "guess": {
+    "title": "是誰呢？",
+    "hint": "選出你覺得 {{name}} 選的角色。",
+    "confirmTitle": "要猜 {{character}} 嗎？",
+    "warning": "猜錯的話，這一局就輸了。",
+    "confirm": "對，我就猜這個"
+  },
+  "finished": {
+    "youWin": "你贏了！",
+    "youLose": "{{name}} 贏了！",
+    "correctGuessYou": "你猜了 {{character}}。答對了！",
+    "correctGuessThey": "{{name}} 猜中了你的角色。",
+    "wrongGuessYou": "你猜了 {{character}}，可是猜錯了。",
+    "wrongGuessThey": "{{name}} 猜了 {{character}}，結果猜錯了。",
+    "yourSecret": "你的角色",
+    "theirSecret": "{{name}} 的角色",
+    "verified": "公平檢查通過",
+    "notVerified": "公平檢查沒有通過：{{name}} 的回答和他公開的角色不符合。",
+    "rematch": "再玩一次",
+    "rematchWaiting": "正在等 {{name}}…",
+    "rematchOffered": "{{name}} 想再玩一次！"
+  },
+  "howTo": {
+    "title": "怎麼玩",
+    "step1": "一位玩家建立遊戲，再用 QR Code、連結或房間代碼邀請另一位玩家。",
+    "step2": "每位玩家偷偷選一個角色。",
+    "step3": "輪流問一個關於對方角色的是非題。",
+    "step4": "把所有不符合答案的角色蓋起來。",
+    "step5": "覺得知道是誰的時候，就猜猜看。猜對就贏了。猜錯的話，這一局就輸了！"
+  },
+  "error": {
+    "createFailed": "無法建立房間。請檢查網路連線後再試一次。",
+    "insecureContext": "這個頁面需要安全（HTTPS）連線，才能幫你的角色保密。"
+  }
+}
