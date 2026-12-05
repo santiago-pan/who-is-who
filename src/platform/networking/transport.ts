@@ -28,6 +28,11 @@ export interface Connection {
   /** Messages received before a handler is attached are buffered and replayed. */
   onData(handler: (data: unknown) => void): void;
   onClose(handler: () => void): void;
+  /**
+   * True when the transport itself detects dead links (the relay does, cheaply). The
+   * game then skips its own PING/PONG heartbeat.
+   */
+  readonly watchesLiveness?: boolean;
 }
 
 export interface HostEndpoint {

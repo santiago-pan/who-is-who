@@ -76,7 +76,7 @@
     "rejectedDeclined": "The host declined your request to join.",
     "sessionExpired": "Your place in that game is no longer available.",
     "hostLeft": "The host has left the game.",
-    "failed": "Unable to establish a direct connection. Some networks block connections between devices. Try another network, such as mobile data.",
+    "failed": "Couldn't connect to the game. Check your internet connection; we'll try again as soon as you're back online.",
     "opponentDisconnected": "{{name}} lost connection. Waiting for them to come back…",
     "online": "Connected",
     "offline": "Disconnected"

@@ -14,6 +14,7 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test --grep-invert @webrtc",
     "test:e2e:webrtc": "playwright test --grep @webrtc",
+    "test:e2e:relay": "playwright test --config playwright.relay.config.ts",
     "portraits:generate": "node --env-file=.env scripts/generate-portraits.mjs",
     "portraits:optimize": "node scripts/optimize-portraits.mjs",
     "validate:characters": "tsx scripts/validate-characters.ts",

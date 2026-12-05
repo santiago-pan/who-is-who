@@ -76,7 +76,7 @@
     "rejectedDeclined": "房主拒絕了你的加入請求。",
     "sessionExpired": "你在那場遊戲的位置已經不在了。",
     "hostLeft": "房主已經離開遊戲。",
-    "failed": "無法建立直接連線。有些網路會擋住裝置之間的連線。請換一個網路試試，例如行動網路。",
+    "failed": "無法連上遊戲。請檢查網路連線；恢復連線後會自動重試。",
     "opponentDisconnected": "{{name}} 斷線了。正在等他回來…",
     "online": "已連線",
     "offline": "已斷線"

@@ -76,7 +76,7 @@
     "rejectedDeclined": "El anfitrión rechazó tu petición para unirte.",
     "sessionExpired": "Tu lugar en esa partida ya no está disponible.",
     "hostLeft": "El anfitrión ha salido de la partida.",
-    "failed": "No se pudo establecer una conexión directa. Algunas redes bloquean las conexiones entre dispositivos. Prueba con otra red, como los datos móviles.",
+    "failed": "No se pudo conectar con la partida. Revisa tu conexión a internet; lo volveremos a intentar en cuanto vuelvas a estar en línea.",
     "opponentDisconnected": "{{name}} perdió la conexión. Esperando a que vuelva…",
     "online": "Con conexión",
     "offline": "Sin conexión"

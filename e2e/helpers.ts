@@ -1,7 +1,10 @@
 import { expect, type BrowserContext, type Page } from '@playwright/test';
 
-/** Selects the dev-only BroadcastChannel transport (two tabs of one browser context). */
-export const LOCAL = '?transport=local';
+/**
+ * Selects the dev-only BroadcastChannel transport (two tabs of one browser context).
+ * Under playwright.relay.config.ts the same tests run over the real relay instead.
+ */
+export const LOCAL = process.env.E2E_TRANSPORT === 'relay' ? '' : '?transport=local';
 
 export async function createRoom(page: Page, name = 'Hana'): Promise<{ code: string; inviteUrl: string }> {
   await page.goto(LOCAL);

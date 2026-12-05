@@ -268,6 +268,10 @@ export const useGame = create<GameStore>((set, get) => {
           session.checkConnection();
         }
       });
+      // Back online after a network drop: try again straight away.
+      window.addEventListener('online', () => {
+        if (session instanceof ClientController) session.checkConnection();
+      });
 
       const stored = loadJson<SavedSession>(sessionStorage, SESSION_KEY, SESSION_MAX_AGE_MS);
       if (!stored || (invitedRoom && invitedRoom !== stored.roomCode)) {

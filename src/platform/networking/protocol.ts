@@ -95,6 +95,7 @@ export class Channel<In extends { type: string }, Out extends { type: string }> 
   /** Sends PINGs and closes the connection when the other side goes silent. */
   startHeartbeat({ intervalMs, timeoutMs }: HeartbeatOptions): void {
     this.stopHeartbeat();
+    if (this.connection.watchesLiveness) return;
     this.lastHeard = Date.now();
     this.heartbeat = setInterval(() => {
       if (Date.now() - this.lastHeard > timeoutMs) {

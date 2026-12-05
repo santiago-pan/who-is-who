@@ -76,7 +76,7 @@
     "rejectedDeclined": "De spelleider heeft je verzoek om mee te doen geweigerd.",
     "sessionExpired": "Je plek in dat spel is er niet meer.",
     "hostLeft": "De spelleider heeft het spel verlaten.",
-    "failed": "Er kan geen directe verbinding worden gemaakt. Sommige netwerken blokkeren verbindingen tussen apparaten. Probeer een ander netwerk, zoals mobiele data.",
+    "failed": "Kan geen verbinding maken met het spel. Controleer je internetverbinding; we proberen het opnieuw zodra je weer online bent.",
     "opponentDisconnected": "{{name}} heeft geen verbinding meer. Even wachten tot die terug is…",
     "online": "Verbonden",
     "offline": "Niet verbonden"
