@@ -12,14 +12,14 @@ Pick a secret character, ask yes-or-no questions, guess theirs before they guess
 ![React 19](https://img.shields.io/badge/React-19-149eca)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 ![Vite](https://img.shields.io/badge/Vite-8-9135ff)
-![WebRTC](https://img.shields.io/badge/WebRTC-peer--to--peer-e8590c)
-![No backend](https://img.shields.io/badge/backend-none-2f9e44)
+![Cloudflare Workers](https://img.shields.io/badge/relay-Cloudflare%20Workers-f38020)
+![No accounts](https://img.shields.io/badge/accounts-none-2f9e44)
 
 </div>
 
 One player's browser hosts the game; the other joins by QR code, link or room code.
-The two browsers then talk directly to each other. There is no game server, no
-database and no accounts.
+The game runs in the host's browser, and a tiny relay passes messages between the two
+players. There is no database and there are no accounts.
 
 Who Is Who? is the first of the One Pan Family Games. The second,
 [Sea Battle](https://github.com/santiago-pan/battleship), is built on the same
@@ -33,8 +33,9 @@ architecture.
 
 ## Features
 
-- **Peer-to-peer.** A WebRTC data channel carries the game. A public signaling service
-  only introduces the two browsers.
+- **Plays on any network.** A small Cloudflare Worker relays messages between the two
+  browsers, so it works on any Wi-Fi or mobile data, including Wi-Fi that keeps devices
+  apart. The relay only passes messages along; the game runs in the host's browser.
 - **24 original characters** with portraits that match the attributes the questions
   are built from.
 - **Guided questions.** Pick from a list grouped by gender, hair, eyes, glasses, hats
@@ -77,6 +78,7 @@ tabs directly and exists in dev builds only.
 | `npm run dev:https` | HTTPS on your LAN, for testing with a phone |
 | `npm run check` | Lint, typecheck, character validation, unit and component tests |
 | `npm run test:e2e` | Playwright with the deterministic local transport |
+| `npm run test:e2e:relay` | The same suite over the real relay, run locally from `../relay` |
 | `npm run test:e2e:webrtc` | Playwright over real PeerJS/WebRTC (needs internet) |
 | `npm run build` | Production build in `dist/` |
 | `npm run deploy` | Uploads to S3 and invalidates CloudFront; asks first, needs `.env` |
@@ -93,7 +95,7 @@ QR code.
 ```
 src/
   platform/            Reusable by other games
-    networking/        Transport interface, PeerJS transport, protocol channel,
+    networking/        Transport interface, relay and PeerJS transports, protocol channel,
                        room codes, reconnection backoff
     invitations/       Invitation URLs, local QR rendering
     components/        Button, Dialog, header, design tokens
@@ -116,7 +118,8 @@ scripts/               Character validation, portrait generation, deploy
 | The responder answers | The browser that owns the secret computes the yes/no answer and judges guesses. The host never learns the guest's character before the reveal. |
 | Commit, then reveal | On selection each player sends `SHA-256([roundId, characterId, nonce])`. At the end both reveal, and each browser checks the other's commitment and every recorded answer. |
 | State snapshots, not event streams | The public state is tiny, so every change ships the whole state with a revision. A reconnecting or refreshed client needs one message to catch up. |
-| Transport behind an interface | PeerJS sits behind `Transport`/`Connection`. Unit tests use an in-memory transport, end-to-end tests use BroadcastChannel, production uses WebRTC. |
+| Transport behind an interface | The game only sees `Transport`/`Connection`. Production uses the relay (one WebSocket per player); unit tests use an in-memory transport and end-to-end tests use BroadcastChannel or a local relay. A direct PeerJS/WebRTC transport remains for builds without `VITE_RELAY_URL`. |
+| A relay instead of direct connections | Direct WebRTC failed on Wi-Fi networks that keep devices apart, and a TURN relay needs a paid service. A Cloudflare Worker with one Durable Object per room ([relay/](https://github.com/santiago-pan/one-pan-games/tree/main/relay) in the one-pan-games repository) works everywhere on the free plan. It only ever sees what the players send each other; secrets stay in each browser until the reveal. |
 | Identity is the connection | Messages never say who sent them; the host attributes a command to the connection it arrived on. Envelopes carry version, room, round, message ID and sequence number, and duplicates, stale rounds, oversized and malformed messages are rejected. |
 | Host approval, two seats | A room code only identifies a session. The host approves each join, and a third player is turned away. |
 | No host migration | If the host tab is closed for good, the game ends and the guest is told. A host refresh is recovered from `sessionStorage`. |
@@ -127,8 +130,9 @@ The original brief, with the revisions made while building, is in
 ### Connection recovery
 
 - **Dropped link:** bounded retries with exponential backoff, then a rejoin with a
-  resume token. Heartbeats detect silent losses, and returning to a suspended mobile
-  tab triggers a check.
+  resume token. Pings to the relay detect silent losses (the relay answers them without
+  waking the room), and the relay tells the other player within about a minute.
+  Returning to a suspended mobile tab, or coming back online, triggers a check.
 - **Page refresh:** the session is restored from `sessionStorage`. Saved sessions
   expire after two hours.
 - **Closed tab:** the session is discarded. That is by design.
@@ -160,13 +164,9 @@ The game is a static site: an S3 bucket behind CloudFront, served under `/who-is
 
 ## Known limits
 
-- **No relay server.** Signaling uses the free public PeerJS service
-  (`0.peerjs.com`), which is best-effort and can be slow. There is no TURN relay, so
-  two devices that cannot reach each other directly, which can happen on some shared
-  Wi-Fi networks, fail to connect and are told to try another network.
-- The signaling host and ICE servers can be replaced without code changes
-  (`VITE_PEER_*` and `VITE_ICE_SERVERS` in `.env`). Never put private TURN credentials
-  in `VITE_` variables: they are compiled into the public bundle.
+- **Depends on the relay.** If the Cloudflare Worker is down, no one can start or join
+  a game. It runs on the Workers free plan, whose daily limits are far above what
+  family play needs. Its address is `VITE_RELAY_URL` in `.env.production`.
 - Two players only.
 - A browser game cannot be cheat-proof. The commit–reveal check detects a changed
   character or a false answer after the round; it does not prevent them.
