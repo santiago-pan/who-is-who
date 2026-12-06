@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { pageLanguage } from '../localization/page-language';
 import { loadJson, saveJson } from './storage';
 
 const KEY = 'opf.settings';
@@ -21,7 +22,8 @@ const DEFAULTS: Persisted = { language: 'en', muted: false, playerName: '', auto
 
 function load(): Persisted {
   const saved = typeof localStorage === 'undefined' ? null : loadJson<Partial<Persisted>>(localStorage, KEY);
-  const language = LANGUAGES.find((l) => l === saved?.language) ?? DEFAULTS.language;
+  // The Chinese and Spanish pages (/zh/, /es/) always open in their language.
+  const language = pageLanguage() ?? LANGUAGES.find((l) => l === saved?.language) ?? DEFAULTS.language;
   return { ...DEFAULTS, ...saved, language };
 }
 

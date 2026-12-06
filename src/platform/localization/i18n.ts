@@ -1,6 +1,7 @@
 import i18next from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import { useSettings, type Language } from '../settings/settings-store';
+import { syncAddress } from './page-language';
 import en from './locales/en.json';
 import es from './locales/es.json';
 import nl from './locales/nl.json';
@@ -32,10 +33,12 @@ export function initI18n(): typeof i18next {
     returnNull: false,
   });
   document.documentElement.lang = language;
+  syncAddress(language);
   useSettings.subscribe((state, previous) => {
     if (state.language === previous.language) return;
     void i18next.changeLanguage(state.language);
     document.documentElement.lang = state.language;
+    syncAddress(state.language);
   });
   return i18next;
 }

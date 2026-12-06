@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "dev:https": "VITE_DEV_HTTPS=1 vite --host",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/lang-pages.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

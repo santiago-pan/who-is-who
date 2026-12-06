@@ -39,14 +39,16 @@ aws s3 cp dist/assets "s3://${GAMES_BUCKET}/${PREFIX}/assets" --recursive \
 
 echo "==> 4/6 Other static files (short cache)"
 aws s3 cp dist "s3://${GAMES_BUCKET}/${PREFIX}" --recursive \
-  --exclude "assets/*" --exclude "index.html" \
+  --exclude "assets/*" --exclude "index.html" --exclude "zh/index.html" --exclude "es/index.html" \
   --cache-control "public,max-age=3600"
 
-echo "==> 5/6 index.html last (always revalidated), then invalidate entry points"
-aws s3 cp dist/index.html "s3://${GAMES_BUCKET}/${PREFIX}/index.html" \
-  --cache-control "no-cache" --content-type "text/html; charset=utf-8"
+echo "==> 5/6 index.html and its Chinese and Spanish pages last (always revalidated), then invalidate entry points"
+for page in index.html zh/index.html es/index.html; do
+  aws s3 cp "dist/${page}" "s3://${GAMES_BUCKET}/${PREFIX}/${page}" \
+    --cache-control "no-cache" --content-type "text/html; charset=utf-8"
+done
 aws cloudfront create-invalidation --distribution-id "${CLOUDFRONT_DISTRIBUTION_ID}" \
-  --paths "/${PREFIX}" "/${PREFIX}/" "/${PREFIX}/index.html" "/${PREFIX}/favicon.svg" "/${PREFIX}/portraits/*" \
+  --paths "/${PREFIX}" "/${PREFIX}/" "/${PREFIX}/index.html" "/${PREFIX}/zh/*" "/${PREFIX}/es/*" "/${PREFIX}/favicon.svg" "/${PREFIX}/portraits/*" \
   --query Invalidation.Id --output text
 
 echo "==> 6/6 Verify https://${GAMES_DOMAIN}/${PREFIX}/"
