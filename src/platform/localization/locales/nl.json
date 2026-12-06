@@ -190,5 +190,12 @@
   "error": {
     "createFailed": "We konden geen kamer maken. Check je internetverbinding en probeer het opnieuw.",
     "insecureContext": "Deze pagina heeft een beveiligde verbinding (HTTPS) nodig om je personage geheim te houden."
+  },
+  "about": {
+    "summary": "Voor ouders",
+    "intro": "Wie is het? is een gratis raadspel voor twee spelers op twee telefoons, tablets of computers, in dezelfde kamer of ver uit elkaar. Elke speler kiest in het geheim een personage; om de beurt stel je ja-of-nee-vragen, zoals \"Draagt jouw persoon een bril?\", en klap je iedereen neer die niet past, tot iemand het goed raadt.",
+    "practiseTitle": "Wat kinderen oefenen",
+    "practise": "Goede vragen stellen, logisch denken en wegstrepen, gezichten en kenmerken beschrijven, en op je beurt wachten.",
+    "free": "Gratis, zonder advertenties en zonder account. Eén speler maakt een kamer en deelt een QR-code, link of kamercode; de ander doet mee. Vanaf 5 jaar, en ook leuk met opa en oma."
   }
 }

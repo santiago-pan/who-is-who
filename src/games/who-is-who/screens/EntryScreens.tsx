@@ -53,6 +53,13 @@ export function HomeScreen() {
         </Button>
       </div>
       <HowToPlay open={howTo} onClose={() => setHowTo(false)} />
+      <details className={styles.about}>
+        <summary>{t('about.summary')}</summary>
+        <p>{t('about.intro')}</p>
+        <h2>{t('about.practiseTitle')}</h2>
+        <p>{t('about.practise')}</p>
+        <p>{t('about.free')}</p>
+      </details>
     </main>
   );
 }

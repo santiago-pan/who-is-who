@@ -1140,3 +1140,34 @@ button.cardSelected:hover {
     transform: rotate(360deg);
   }
 }
+
+/* ---------- For parents: what the game is and teaches (also for search engines) ---------- */
+.about {
+  color: var(--on-dark-muted);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.about summary {
+  cursor: pointer;
+  text-align: center;
+  font-weight: 600;
+  list-style: none;
+  padding: 6px;
+}
+.about summary::-webkit-details-marker {
+  display: none;
+}
+.about summary::after {
+  content: ' ▾';
+}
+.about[open] summary::after {
+  content: ' ▴';
+}
+.about p {
+  margin: 10px 0 0;
+}
+.about h2 {
+  margin: 14px 0 0;
+  font-size: 1.05rem;
+  color: inherit;
+}

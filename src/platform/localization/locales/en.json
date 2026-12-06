@@ -190,5 +190,12 @@
   "error": {
     "createFailed": "We couldn't create a room. Check your internet connection and try again.",
     "insecureContext": "This page needs a secure (HTTPS) connection to keep your character secret."
+  },
+  "about": {
+    "summary": "For parents",
+    "intro": "Who Is Who? is a free two-player guessing game you play on two phones, tablets or computers, in the same room or far apart. Each player secretly picks a character, then you take turns asking yes-or-no questions, like \"Does your person wear glasses?\", and flip down everyone who doesn't match until someone makes the right guess.",
+    "practiseTitle": "What children practise",
+    "practise": "Asking good questions, logical thinking and ruling things out, describing faces and features, and taking turns.",
+    "free": "Free, with no ads and no accounts. One player creates a room and shares a QR code, link or room code; the other joins. For ages 5 and up, and fun with grandparents too."
   }
 }
