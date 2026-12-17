@@ -107,17 +107,23 @@ export function SoundToggle() {
   );
 }
 
+/** The games catalog in this language: /zh/ and /es/ have their own, Dutch uses the English one. */
+export function catalogPath(language: Language): string {
+  return language === 'zh-TW' ? '/zh/' : language === 'es' ? '/es/' : '/';
+}
+
 /** Top bar shared by every screen (and, later, every game on the platform). */
 export function AppHeader({ children }: { children?: ReactNode }) {
   const { t } = useTranslation();
+  const language = useSettings((s) => s.language);
   return (
     <header className={styles.header}>
-      <div className={styles.brand}>
+      <a className={styles.brand} href={catalogPath(language)} title={t('nav.catalog')}>
         <span className={styles.brandMark} aria-hidden="true">
           ?
         </span>
         <span className={styles.brandName}>{t('app.brand')}</span>
-      </div>
+      </a>
       <div className={styles.headerTools}>
         {children}
         <LanguageSelect />

@@ -196,6 +196,15 @@
     "intro": "¿Quién es quién? es un juego de adivinar gratuito para dos jugadores, en dos móviles, tabletas u ordenadores, en la misma habitación o a distancia. Cada jugador elige en secreto un personaje y, por turnos, hacéis preguntas de sí o no, como «¿Tu persona lleva gafas?», y bajáis a quien no encaje hasta que alguien acierta.",
     "practiseTitle": "Qué practican los niños",
     "practise": "Hacer buenas preguntas, pensar con lógica y descartar, describir caras y rasgos, y respetar los turnos.",
-    "free": "Gratis, sin anuncios y sin cuentas. Un jugador crea una sala y comparte un código QR, un enlace o el código de sala; el otro se une. Para mayores de 5 años, y también para jugar con los abuelos."
+    "free": "Gratis, sin anuncios y sin cuentas. Un jugador crea una sala y comparte un código QR, un enlace o el código de sala; el otro se une. Para mayores de 5 años, y también para jugar con los abuelos.",
+    "relatedLead": "Otro juego para dos, en dos dispositivos:",
+    "relatedName": "Batalla en el mar"
+  },
+  "intro": {
+    "devices": "Necesitáis dos dispositivos, uno por jugador: móviles, tabletas u ordenadores.",
+    "join": "Para unirse desde el segundo dispositivo: escanea el código QR o abre el enlace, o toca «Unirse a una partida» y escribe el código de la sala. Después escribe tu nombre y toca «Pedir unirse»."
+  },
+  "nav": {
+    "catalog": "Más juegos gratis"
   }
 }

@@ -253,6 +253,12 @@
   font-weight: 500;
   font-size: 0.98rem;
   color: var(--on-dark-muted);
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+.brand:hover .brandName {
+  text-decoration: underline;
 }
 
 .brandMark {

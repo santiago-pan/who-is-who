@@ -3,7 +3,11 @@ import { useTranslation } from 'react-i18next';
 import { Button } from '../../../platform/components/Button';
 import ui from '../../../platform/components/ui.module.css';
 import { normalizeRoomCode, ROOM_CODE_LENGTH } from '../../../platform/networking/room-manager';
+import { pathFor } from '../../../platform/localization/page-language';
 import { useSettings } from '../../../platform/settings/settings-store';
+
+/** The other game for two, linked from the parents' panel. */
+const OTHER_GAME = '/sea-battle/';
 import { COLLECTION_IDS, DEFAULT_COLLECTION_ID, getCollection } from '../characters';
 import { HowToPlay } from '../components/dialogs';
 import { Portrait } from '../components/Portrait';
@@ -16,6 +20,7 @@ export function HomeScreen() {
   const go = useGame((s) => s.go);
   const [howTo, setHowTo] = useState(false);
   const faces = getCollection(DEFAULT_COLLECTION_ID).collection.characters;
+  const language = useSettings((s) => s.language);
 
   return (
     <main className={styles.page}>
@@ -59,6 +64,9 @@ export function HomeScreen() {
         <h2>{t('about.practiseTitle')}</h2>
         <p>{t('about.practise')}</p>
         <p>{t('about.free')}</p>
+        <p>
+          {t('about.relatedLead')} <a href={pathFor(OTHER_GAME, language)}>{t('about.relatedName')}</a>
+        </p>
       </details>
     </main>
   );

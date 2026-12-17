@@ -196,6 +196,15 @@
     "intro": "Wie is het? is een gratis raadspel voor twee spelers op twee telefoons, tablets of computers, in dezelfde kamer of ver uit elkaar. Elke speler kiest in het geheim een personage; om de beurt stel je ja-of-nee-vragen, zoals \"Draagt jouw persoon een bril?\", en klap je iedereen neer die niet past, tot iemand het goed raadt.",
     "practiseTitle": "Wat kinderen oefenen",
     "practise": "Goede vragen stellen, logisch denken en wegstrepen, gezichten en kenmerken beschrijven, en op je beurt wachten.",
-    "free": "Gratis, zonder advertenties en zonder account. Eén speler maakt een kamer en deelt een QR-code, link of kamercode; de ander doet mee. Vanaf 5 jaar, en ook leuk met opa en oma."
+    "free": "Gratis, zonder advertenties en zonder account. Eén speler maakt een kamer en deelt een QR-code, link of kamercode; de ander doet mee. Vanaf 5 jaar, en ook leuk met opa en oma.",
+    "relatedLead": "Nog een spel voor twee, op twee apparaten:",
+    "relatedName": "Sea Battle"
+  },
+  "intro": {
+    "devices": "Je hebt twee apparaten nodig, één per speler: telefoons, tablets of computers.",
+    "join": "Meedoen vanaf het tweede apparaat: scan de QR-code of open de link, of tik op Meedoen en typ de kamercode. Typ dan je naam en tik op Vraag om mee te doen."
+  },
+  "nav": {
+    "catalog": "Meer gratis spellen"
   }
 }
